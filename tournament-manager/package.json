@@ -77,8 +77,8 @@
     "@playwright/test": "1.41.2",
     "@next/bundle-analyzer": "14.0.4"
   },
-  "engines": {
-    "node": "18.17.0 || 20.10.0",
-    "npm": ">=9.0.0"
-  }
+ "engines": {
+  "node": "20.x",
+  "npm": ">=9"
+}
 }
